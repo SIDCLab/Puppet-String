@@ -1,0 +1,13 @@
+# Optional extras for scripts/llm_ra_agent.py
+# Install after the core environment:
+#   uv pip install -r requirements-llm.txt --torch-backend=auto
+
+torch==2.7.0
+python-dotenv
+pyttsx3
+langchain>=0.3.0,<0.4
+langchain-openai>=0.2.0,<0.4
+langchain-core>=0.3.0,<0.4
+openai-whisper
+webrtcvad
+sounddevice
